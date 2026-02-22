@@ -1,0 +1,1 @@
+{"alarm_threshold": 1.0, "scale_factor": -626.0885, "scale_offset": -10023.909, "log_entries": [{"g": 7.4, "ts": "2026-02-22 17:32", "note": "0g Filament"}, {"g": 0.1, "ts": "2026-02-22 17:44", "note": "0g Filament"}], "last_tag": null, "timestamp": 825095326, "spool_weight_g": 5.0}
